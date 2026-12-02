@@ -1,5 +1,10 @@
 # EduNova LMS — Part B · First Release
 
+## Project Demonstration Video
+
+Watch our EduNova project demonstration:
+https://youtu.be/SoBuxnPUnOM
+
 A Learning Management System built with a **React 18 + Tailwind CSS** frontend on top of a **Node.js + Express + MongoDB (Mongoose)** backend that follows the **MVC** pattern, with JWT authentication, role-based authorisation and 59 passing end-to-end API tests.
 
 ## Quick start (frontend + backend)
